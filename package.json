@@ -1,0 +1,17 @@
+{
+  "name": "lambdatest-accessibility-playwright",
+  "version": "1.0.0",
+  "description": "Playwright Accessibility test sample repository",
+  "main": "lambdatest-setup.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "npx playwright test --config=./playwright.config.js"
+  },
+  "author": "LambdaTest",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
